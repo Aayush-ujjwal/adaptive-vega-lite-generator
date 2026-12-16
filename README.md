@@ -29,6 +29,7 @@ General-purpose LLMs frequently hallucinate column names, emit broken JSON synta
 
 ## Example Output Schema
 
+```json
 {
   "chart_type": "scatter",
   "vega_lite_spec": {
@@ -41,3 +42,4 @@ General-purpose LLMs frequently hallucinate column names, emit broken JSON synta
   },
   "rationale": "A scatter plot is selected to visualize the geographic distribution of stores using latitude and longitude coordinates. The specification filters out records with missing coordinates or invalid status values to ensure only consistent data points are rendered."
 }
+```
