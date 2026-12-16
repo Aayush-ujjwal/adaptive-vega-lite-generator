@@ -29,11 +29,10 @@ General-purpose LLMs frequently hallucinate column names, emit broken JSON synta
 
 ## Example Output Schema
 
-```json
 {
   "chart_type": "scatter",
   "vega_lite_spec": {
-    "$schema": "[https://vega.github.io/schema/vega-lite/v5.json](https://vega.github.io/schema/vega-lite/v5.json)",
+    "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
     "mark": "point",
     "encoding": {
       "x": {"field": "longitude", "type": "quantitative"},
