@@ -4,7 +4,7 @@ An end-to-end specialized LLM pipeline built for the **Adaptive Intelligence Cha
 
 ## Links & Artifacts
 - **Kaggle Dataset (1,000 Instruction Pairs + Starter Notebook):** [Adaptive Table-to-Vega-Lite Instruction Dataset](https://www.kaggle.com/datasets/aayushujjwal/adaptive-table-to-vega-lite-instruction-dataset)
-- **Hugging Face Fine-Tuned Model:** `[Add Hugging Face Link once AutoScientist completes]`
+- **Hugging Face Fine-Tuned Model:** `[(https://huggingface.co/aayushujjwal/adaption_table_to_vega_lite)]`
 - **Base Model:** `NVIDIA Nemotron 3 Super 120B`
 
 ---
