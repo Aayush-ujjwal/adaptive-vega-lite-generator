@@ -27,7 +27,19 @@ General-purpose LLMs frequently hallucinate column names, emit broken JSON synta
    - Augmented the seed dataset to **19,700 training pairs** and fine-tuned **NVIDIA Nemotron 3 Super 120B** via Adaption's AutoScientist workflow.
 
 ---
+## AutoScientist Evaluation Results
 
+* **Benchmark Gain:** **+39.1%** improvement over the base model (`NVIDIA Nemotron 3 Super 120B`) via Adaption's **AutoScientist** workflow.
+* **Key Focus:** Schema-grounded column binding, valid Vega-Lite v5 JSON syntax, and anomaly-aware visual encoding.
+
+## Dataset Expansion Breakdown
+
+Through Adaption's **Adaptive Data** visualization analysis (5,000-row augmented snapshot), expansion sources cleanly separate core domain depth from cross-domain generalization:
+
+* **Data analysis & visualization:** **2,593 rows** (93.6% domain-specific / 2,428 rows, 6.4% original / 165 rows)
+* **Cross-domain diversity:** **2,407 rows** (100% domain-diversity across 11 other domains: code, corporate business, math, technology, science, writing/editing/communication, how-to, market analysis, history, academic education, and language)
+
+![Expansion sources by domain](./expansion_sources_by_domain.png)
 ## Example Output Schema
 
 ```json
