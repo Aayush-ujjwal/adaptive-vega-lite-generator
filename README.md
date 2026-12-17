@@ -13,7 +13,7 @@ An end-to-end specialized LLM pipeline built for the **Adaptive Intelligence Cha
 General-purpose LLMs frequently hallucinate column names, emit broken JSON syntax, or select poor visual encodings when asked to generate charts from messy enterprise tables containing missing values, skewed distributions, or high-cardinality categories.
 
 ## Solution Overview
-![Dataset Telemetry](ss%20adaption%20.png)
+![Dataset Telemetry](assets/ss%20adaption%20.png)
 1. **Synthetic Data Engineering (`Adaptive Data`):**
    - Generated **1,000 structured instruction-completion pairs** (`table_to_vega_lite`) across e-commerce, SaaS, logistics, and financial KPIs.
    - Explicitly injected real-world tabular anomalies (missing values, skewed numeric distributions, high-cardinality dimensions) to train robust chart selection and filtering logic.
@@ -39,7 +39,9 @@ Through Adaption's **Adaptive Data** visualization analysis (5,000-row augmented
 * **Data analysis & visualization:** **2,593 rows** (93.6% domain-specific / 2,428 rows, 6.4% original / 165 rows)
 * **Cross-domain diversity:** **2,407 rows** (100% domain-diversity across 11 other domains: code, corporate business, math, technology, science, writing/editing/communication, how-to, market analysis, history, academic education, and language)
 
-![Expansion sources by domain](Expansion%20sources%20by%20domain.png)## Example Output Schema
+![Expansion sources by domain](assets/Expansion%20sources%20by%20domain.png)
+
+## Example Output Schema
 
 ```json
 {
