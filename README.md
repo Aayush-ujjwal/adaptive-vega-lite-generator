@@ -39,8 +39,7 @@ Through Adaption's **Adaptive Data** visualization analysis (5,000-row augmented
 * **Data analysis & visualization:** **2,593 rows** (93.6% domain-specific / 2,428 rows, 6.4% original / 165 rows)
 * **Cross-domain diversity:** **2,407 rows** (100% domain-diversity across 11 other domains: code, corporate business, math, technology, science, writing/editing/communication, how-to, market analysis, history, academic education, and language)
 
-![Expansion sources by domain](./expansion_sources_by_domain.png)
-## Example Output Schema
+![Expansion sources by domain](Expansion%20sources%20by%20domain.png)## Example Output Schema
 
 ```json
 {
